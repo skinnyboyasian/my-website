@@ -21,4 +21,10 @@ body {
     border: none;
     border-radius: 20px;
     cursor: pointer;
+    box-shadow: 5px 5px lightgray;
+}
+
+#button:active {
+    box-shadow: none;
+    transform: translate(5px, 5px);
 }
