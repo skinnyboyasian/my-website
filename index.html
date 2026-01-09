@@ -11,10 +11,33 @@
         <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
     </head>
     <body>
-        <p id="amountText"></p>
-        <button id="button">
-            Click Me!
-        </button>
+        <p>Click Power: <span id="clickValue"></span></p>
+        <p>Autoclick power: <span id="autoClickValue"><span></p>
+
+        <div><p id="amount"></p></div>
+        <button id="clicker" class="btn">Click Me!</button>
+
+        <div class="shop">
+            <button id="clickPower" class="btn">Click Power Upgrade: <span id="clickPowerCost"></span></button>
+            <button id="autoClick" class="btn">Autoclick Upgrade: <span id="autoClickCost"></span></button>
+            <button id="win" class="btn">Win The Game!: <span id="winCost"></span></button>
+        </div>
+
+        <div id="winOverlay" style=
+        "
+        display: none;
+        position: fixed;
+        background-image: url(assets/confetti.jpg);
+        width: 100vw;
+        height: 100vh;
+        align-items: center;
+        justify-content: center;
+        font-family: 'Comic Sans MS', 'Comic Sans', cursive, sans-serif;
+        font-size: 5rem;
+        ">
+        You Win!
+        </div>
+
         <script src="script.js"></script>
     </body>
 </html>

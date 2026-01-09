@@ -11,20 +11,60 @@ body {
     margin: 0;
 }
 
-#amountText, #button {
-    font-family: cursive;
+p {
+    font-family: "Comic Sans MS", "Comic Sans", cursive, sans-serif;
 }
 
-#button {
-    width: 150px;
-    height: 50px;
+div #amount {
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    font-size: 5rem;
+
+    background-image: url(assets/card.png);
+}
+
+.btn {
+    width: 10%;
+    height: 7.5%;
     border: none;
     border-radius: 20px;
     cursor: pointer;
     box-shadow: 5px 5px lightgray;
+    font-family: cursive;
+
+    transition: transform 0.05s;
 }
 
-#button:active {
+.btn:hover {
+    transform: scale(1.1);
+}
+
+.btn:active {
     box-shadow: none;
-    transform: translate(5px, 5px);
+    transform: scale(1.1) translate(5px, 5px);
+}
+
+.shop {
+    background-color: beige;
+    border-left: 5px solid bisque;
+
+    position: fixed;
+    right: 0;
+    width: 25vh;
+    height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    padding: 10px;
+}
+
+.shop .btn {
+    width: 75%;
+    margin: 10px;
+}
+
+#win {
+    background: linear-gradient(135deg, gold, goldenrod);
+    box-shadow: 5px 5px goldenrod;
 }
