@@ -91,7 +91,6 @@ function winner() {
 clicker.onclick = increaseAmount; 
 clickPEL.onclick = increaseClick; 
 clickAEl.onclick = increaseAutoClick;
-
 win.onclick = winner;
 
 //loops
